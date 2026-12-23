@@ -79,9 +79,9 @@
 </head>
 <body>
   <main>
-    <div class="eyebrow">Apex Swing &middot; Android, Wear OS &amp; Garmin Connect IQ</div>
+    <div class="eyebrow">Apex Swing &middot; iPhone, Android, Wear OS &amp; Garmin Connect IQ</div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective Date: December 17, 2026</p>
+    <p class="updated">Effective Date: December 23, 2026</p>
 
     <p>
       <strong>Apex Swing</strong> is designed to work 100% on-device. We do not operate backend servers,
@@ -91,7 +91,7 @@
     <div class="pill">Zero Accounts &middot; Zero Cloud Servers &middot; Zero Ads &middot; Zero Analytics</div>
 
     <h2>1. Data Processed On-Device</h2>
-    <p>To track and summarize your badminton sessions, Apex Swing processes the following data strictly on your watch and phone:</p>
+    <p>To track and summarize your racket-sport sessions, Apex Swing processes the following data strictly on your watch and phone:</p>
     <ul>
       <li><strong>Motion sensors (Accelerometer &amp; Gyroscope):</strong> Used on your watch during active workouts to detect swings, rallies, relative power index, and experimental stroke estimates.</li>
       <li><strong>Health &amp; Fitness telemetry (Wear OS):</strong> With your permission (<code>BODY_SENSORS</code> and <code>ACTIVITY_RECOGNITION</code>), Apex Swing uses Wear OS Health Services to read live heart rate and calories burned during active matches.</li>
@@ -100,25 +100,28 @@
 
     <h2>2. Local Watch-to-Phone Sync</h2>
     <p>
-      Finished matches transfer directly between your own watch and your own Android phone using:
+      Finished matches transfer directly between your own watch and your own phone using:
     </p>
     <ul>
       <li><strong>Wear OS:</strong> Local peer-to-peer sync via Google Play Services Wearable Data Layer (<code>Wearable.DataClient</code>).</li>
-      <li><strong>Garmin Connect IQ:</strong> Local device-to-device sync via Garmin Connect Mobile and an on-device loopback endpoint (<code>127.0.0.1</code>) active only while the companion app is open.</li>
+      <li><strong>Garmin Connect IQ on Android:</strong> Local device-to-device sync via Garmin Connect Mobile and an on-device loopback endpoint (<code>127.0.0.1</code>) active only while the companion app is open.</li>
+      <li><strong>Garmin Connect IQ on iPhone:</strong> Bluetooth sync through the Garmin Connect app and the Garmin Connect IQ Mobile SDK. The iPhone app asks for Bluetooth permission only to find your Garmin watch and receive your matches from it. It does not use Bluetooth for anything else.</li>
     </ul>
     <p>No match data is transmitted to Apex Swing developer servers.</p>
 
     <h2>3. Match Card Images</h2>
     <p>
-      When you tap <strong>Download</strong>, Apex Swing renders a 16:9 image locally and saves it to the
-      <code>Pictures/ApexSwing</code> folder in your device gallery. Nothing is uploaded automatically.
+      When you tap <strong>Download</strong> or save a match card, Apex Swing renders an image locally and saves it to your
+      device's photo library or gallery. Nothing is uploaded automatically.
+      On iPhone, the app asks for add-only Photos permission and cannot read your other photos.
       On Android 9 and below, the app asks for storage permission solely to save this image.
     </p>
 
     <h2>4. Data Retention &amp; Deletion</h2>
     <p>
       Because all data is stored locally on your devices, you are in complete control. You can delete all stored
-      matches and preferences at any time by clearing the app's storage in Android/Wear OS Settings or uninstalling the app.
+      matches and preferences at any time by clearing the app's storage in Android/Wear OS Settings or by uninstalling the app
+      (on iPhone, deleting the app removes its data).
     </p>
 
     <h2>5. Children's Privacy</h2>
@@ -130,7 +133,7 @@
     <h2>6. Changes &amp; Contact</h2>
     <p>
       If this policy is updated for future features, the effective date above will be revised. For questions or support,
-      contact the developer using the contact details on the Apex Swing page in Google Play.
+      contact the developer using the contact details on the Apex Swing page in Google Play or the App Store.
     </p>
   </main>
 </body>
